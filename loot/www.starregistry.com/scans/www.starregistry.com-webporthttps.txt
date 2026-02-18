@@ -1,0 +1,1 @@
+sniper -t www.starregistry.com -m webporthttps -p 443 --noreport  -w www.starregistry.com

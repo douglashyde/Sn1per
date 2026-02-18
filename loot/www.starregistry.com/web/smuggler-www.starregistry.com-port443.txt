@@ -1,0 +1,17 @@
+
+  ______                         _              
+ / _____)                       | |             
+( (____  ____  _   _  ____  ____| | _____  ____ 
+ \____ \|    \| | | |/ _  |/ _  | || ___ |/ ___)
+ _____) ) | | | |_| ( (_| ( (_| | || ____| |    
+(______/|_|_|_|____/ \___ |\___ |\_)_____)_|    
+                    (_____(_____|               
+
+     @defparam                         v1.1
+
+[+] URL        : https://www.starregistry.com:443
+[+] Method     : POST
+[+] Endpoint   : 
+[+] Configfile : default.py
+[+] Timeout    : 5.0 seconds
+[+] Error      : Unable to connect to host

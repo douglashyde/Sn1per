@@ -1,0 +1,1 @@
+P5 - INFO, Server Header Disclosure - HTTP, http://www.starregistry.com:80//, server: envoy

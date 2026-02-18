@@ -1,0 +1,1 @@
+P4 - LOW, Clickjacking,https://www.starregistry.com:443/,x-frame-options: SAMEORIGIN

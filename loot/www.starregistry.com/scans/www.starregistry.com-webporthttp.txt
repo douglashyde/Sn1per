@@ -1,0 +1,1 @@
+sniper -t www.starregistry.com -m webporthttp -p 80 --noreport  -w www.starregistry.com

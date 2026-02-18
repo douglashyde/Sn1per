@@ -1,0 +1,11 @@
+ WP Rocket 3.20.3
+ HSTS 
+ Yoast SEO Premium 26.8
+ Envoy 
+ Cloudflare 
+ Yoast SEO 26.9
+ PHP 8.2.30
+ HTTP/3 
+ WP Rocket 
+ report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=7JSnwkHLUyZ3v5%2F10uWXYGIzSs%2F%2BFuZ%2B9AY5xJKj%2F4jf5SLCtSHNJ0AD%2FmGbKe8KLGbY3L2gS0etg11JEoV2R3iaoBeZ7DGenKe2zRmHmb7NXSmy"}]}
+ nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}

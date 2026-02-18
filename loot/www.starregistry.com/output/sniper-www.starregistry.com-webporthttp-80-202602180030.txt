@@ -1,0 +1,436 @@
+ * Starting PostgreSQL 16 database server
+   ...done.
+[94m[*][0m Loaded configuration file from /usr/share/sniper/sniper.conf [94m[[0m[92mOK[0m[94m][0m
+[94m[*][0m Loaded configuration file from /root/.sniper.conf [94m[[0m[92mOK[0m[94m][0m
+[94m[*][0m Saving loot to /usr/share/sniper/loot/workspace/www.starregistry.com [94m[[0m[92mOK[0m[94m][0m
+[94m[*][0m Scanning www.starregistry.com [94m[[0m[92mOK[0m[94m][0m
+[91m                ____               [0m
+[91m    _________  /  _/___  ___  _____[0m
+[91m   / ___/ __ \ / // __ \/ _ \/ ___/[0m
+[91m  (__  ) / / // // /_/ /  __/ /    [0m
+[91m /____/_/ /_/___/ .___/\___/_/     [0m
+[91m               /_/                 [0m
+[0m
+[93m + -- --=[https://sn1persecurity.com
+[93m + -- --=[Sn1per v9.2 by @xer0dayz
+
+
+               ;               ,           
+             ,;                 '.         
+            ;:                   :;        
+           ::                     ::       
+           ::                     ::       
+           ':                     :        
+            :.                    :        
+         ;' ::                   ::  '     
+        .'  ';                   ;'  '.    
+       ::    :;                 ;:    ::   
+       ;      :;.             ,;:     ::   
+       :;      :;:           ,;"      ::   
+       ::.      ':;  ..,.;  ;:'     ,.;:   
+        "'"...   '::,::::: ;:   .;.;""'    
+            '"""....;:::::;,;.;"""         
+        .:::.....'"':::::::'",...;::::;.   
+       ;:' '""'"";.,;:::::;.'""""""  ':;   
+      ::'         ;::;:::;::..         :;  
+     ::         ,;:::::::::::;:..       :: 
+     ;'     ,;;:;::::::::::::::;";..    ':.
+    ::     ;:"  ::::::"""'::::::  ":     ::
+     :.    ::   ::::::;  :::::::   :     ; 
+      ;    ::   :::::::  :::::::   :    ;  
+       '   ::   ::::::....:::::'  ,:   '   
+        '  ::    :::::::::::::"   ::       
+           ::     ':::::::::"'    ::       
+           ':       """""""'      ::       
+            ::                   ;:        
+            ':;                 ;:"        
+    -hrr-     ';              ,;'          
+                "'           '"            
+                  ''''[0m
+
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m RUNNING TCP PORT SCAN [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[93m + -- --=[Port 80 opened... running tests...[0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m CHECKING HTTP HEADERS AND METHODS [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+HTTP/1.1 403 Forbidden
+date: Wed, 18 Feb 2026 00:30:15 GMT
+content-type: text/plain; charset=UTF-8
+content-length: 16
+x-frame-options: SAMEORIGIN
+referrer-policy: same-origin
+cache-control: private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0
+expires: Thu, 01 Jan 1970 00:00:01 GMT
+server: envoy
+cf-ray: 9cf96a35bc4e49f5-ORD
+x-envoy-upstream-service-time: 30
+
+HTTP/1.1 403 Forbidden
+date: Wed, 18 Feb 2026 00:30:16 GMT
+content-type: text/plain; charset=UTF-8
+content-length: 16
+x-frame-options: SAMEORIGIN
+referrer-policy: same-origin
+cache-control: private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0
+expires: Thu, 01 Jan 1970 00:00:01 GMT
+server: envoy
+cf-ray: 9cf96a361897eafc-ORD
+x-envoy-upstream-service-time: 36
+
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m DISPLAYING META GENERATOR TAGS [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m DISPLAYING COMMENTS [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m DISPLAYING SITE LINKS [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m CHECKING FOR WAF [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m GATHERING HTTP INFO [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m GATHERING WEB FINGERPRINT [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+ Envoy 
+ cf-ray: 9cf96a5c4fe8ef0a-ORD
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m SAVING SCREENSHOTS [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m RUNNING NMAP SCRIPTS [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-02-18 00:30 UTC
+NSE: Loaded 51 scripts for scanning.
+NSE: Script Pre-scanning.
+Initiating NSE at 00:30
+Completed NSE at 00:30, 0.00s elapsed
+Initiating NSE at 00:30
+Completed NSE at 00:30, 0.00s elapsed
+NSE: Script Post-scanning.
+Initiating NSE at 00:30
+Completed NSE at 00:30, 0.00s elapsed
+Initiating NSE at 00:30
+Completed NSE at 00:30, 0.00s elapsed
+Read data files from: /usr/bin/../share/nmap
+Nmap done: 0 IP addresses (0 hosts up) scanned in 0.21 seconds
+           Raw packets sent: 0 (0B) | Rcvd: 0 (0B)
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m RUNNING PASSIVE WEB SPIDER [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m FETCHING WAYBACK MACHINE URLS [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+<html>
+<head><title>301 Moved Permanently</title></head>
+<body>
+<center><h1>301 Moved Permanently</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m FETCHING HACKERTARGET URLS [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+Access denied: dns_nxdomainhttps://www.starregistry.com/cancer/
+https://www.starregistry.com/product-catalog/
+https://www.starregistry.com/name-a-star/tara-reid-blog/
+https://www.starregistry.com/name-a-star/elton-john-blog/
+https://www.starregistry.com/product-catalog/calligraphy/
+https://www.facebook.com/StarRegistry/
+https://www.starregistry.com/name-a-star/mark-hamill-blog/
+https://www.starregistry.com/name-a-star/wendy-williams-blog/
+https://starregistry.co.rs/
+https://www.starregistry.com/1-custom-name-a-star-gift/
+https://www.starregistry.com/contact/
+https://www.starregistry.com/memorial/
+https://www.starregistry.com/faq/
+https://www.starregistry.com/terms-and-conditions/
+https://www.starregistry.com/constellation-name/
+https://www.starregistry.com/return-policy/
+https://www.starregistry.com/sagittarius/
+https://www.starregistry.com/3-gold-ultimate-name-a-star-gift/
+https://www.starregistry.com/aries/
+https://www.starregistry.com/leo/
+https://www.starregistry.com/buy-a-star/valentines-day-gift/
+https://starregistry.ca/
+https://www.starregistry.com/zodiac-sign/
+https://www.starregistry.com/stars-named-for-public-figures/
+https://www.starregistry.com/my-account/
+https://www.starregistry.com/aquarius/
+https://hubblesite.org/contents/news-releases/1993/news-1993-07.html
+https://www.starregistry.com/about/
+https://www.starregistry.com/buy-a-star/memorial-gift/
+https://www.pinterest.com/istarregistry
+https://www.instagram.com/starregistry/
+https://www.starregistry.com/blog/
+https://www.starregistry.com/taurus/
+https://www.starregistry.com/buy-a-star/christmas-holiday-gift/
+https://www.sterntaufe.ch/en
+https://www.starregistry.com/name-a-star/
+https://www.starregistry.com/name-a-star/susan-sarandon-blog/
+https://www.starregistry.com/pisces/
+https://csillagom.hu/
+https://www.starregistry.com/wish/
+https://www.starregistry.com/name-a-star/viola-davis-blog/
+https://x.com/StarRegistry
+https://www.starregistry.com/product/gift-card/
+https://www.starregistry.com/cart/
+https://www.starregistry.com/buy-a-star-kit/
+https://www.starregistry.com/find-my-star/
+https://www.starregistry.co.uk/
+https://www.starregistry.com.au/
+https://goo.gl/maps/V4LsQmmfKDq3ke8HA
+https://www.starregistry.com/virgo/
+https://www.starregistry.com/product-catalog/photographic-sky-image/
+https://www.starregistry.com/scorpio/
+https://goo.gl/maps/aX8SB5YpHeVoWbpe7
+https://www.starregistry.com/product-catalog/engravable/
+https://www.starregistry.com/4-black-deluxe-name-a-star-gift/
+https://www.starregistry.com/registered-trademarks/
+https://www.starregistry.com/privacy-policy/
+https://www.starregistry.com/2-gold-deluxe-name-a-star-gift/
+https://goo.gl/maps/iD1qih9QuXZuhYuM9
+https://www.starregistry.com/libra/
+https://www.starregistry.com/product-catalog/your-place-in-the-cosmos/
+https://www.starregistry.com/name-a-star/spike-lee-blog/
+https://www.starregistry.com/star-naming-news/
+https://www.starregistry.com/gemini/
+https://www.starregistry.com/capricorn/
+https://www.bbb.org/
+https://www.starregistry.com/5-black-ultimate-name-a-star-gift/
+http://loc.gov
+https://www.starregistry.com/buy-a-star/
+https://www.starregistry.com/
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m FETCHING GUA URLS [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m RUNNING ACTIVE WEB SPIDER & APPLICATION SCAN [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m
+[91m
+[91m                _.._
+[91m              .'    '.
+[91m             /   __   \ 
+[91m          ,  |   ><   |  ,
+[91m         . \  \      /  / .
+[91m          \_'--`(  )'--'_/
+[91m            .--'/()'--.
+[91m@xer0dayz  /  /` '' `\  \ 
+[91m             |        |
+[91m              \      /
+[91m
+[0m
+[93m + -- --=[ https://sn1persecurity.com[0m
+[93m + -- --=[ blackwidow v1.3 by @xer0dayz [0m
+[0m
+
+[92m==================================================================================================[0m
+[92mhttp://www.starregistry.com:80
+[92m==================================================================================================[0m
+[92m__________________________________________________________________________________________________[0m
+[91m
+[91m
+[91m                _.._
+[91m              .'    '.
+[91m             /   __   \ 
+[91m          ,  |   ><   |  ,
+[91m         . \  \      /  / .
+[91m          \_'--`(  )'--'_/
+[91m            .--'/()'--.
+[91m@xer0dayz  /  /` '' `\  \ 
+[91m             |        |
+[91m              \      /
+[91m
+[0m
+[93m + -- --=[ https://sn1persecurity.com[0m
+[93m + -- --=[ blackwidow v1.3 by @xer0dayz [0m
+[0m
+[92m[+] URL's Discovered: 
+/usr/share/blackwidow/www.starregistry.com_80/www.starregistry.com_80-urls-sorted.txt[0m
+[92m__________________________________________________________________________________________________[0m
+[0m
+[92m[+] Dynamic URL's Discovered: 
+/usr/share/blackwidow/www.starregistry.com_80/www.starregistry.com_80-dynamic-sorted.txt[0m
+[92m__________________________________________________________________________________________________[0m
+[0m
+[92m[+] Form URL's Discovered: 
+/usr/share/blackwidow/www.starregistry.com_80/www.starregistry.com_80-forms-sorted.txt[0m
+[92m__________________________________________________________________________________________________[0m
+[0m
+[92m[+] Unique Dynamic Parameters Discovered: 
+/usr/share/blackwidow/www.starregistry.com_80/www.starregistry.com_80-dynamic-unique.txt[0m
+[92m__________________________________________________________________________________________________[0m
+[0m
+[92m[+] Sub-domains Discovered: 
+/usr/share/blackwidow/www.starregistry.com_80/www.starregistry.com_80-subdomains-sorted.txt[0m
+[92m__________________________________________________________________________________________________[0m
+[0m
+[92m[+] Emails Discovered: 
+/usr/share/blackwidow/www.starregistry.com_80/www.starregistry.com_80-emails-sorted.txt[0m
+[92m__________________________________________________________________________________________________[0m
+[0m
+[92m[+] Phones Discovered: 
+/usr/share/blackwidow/www.starregistry.com_80/www.starregistry.com_80-phones-sorted.txt[0m
+[92m__________________________________________________________________________________________________[0m
+[0m
+[91m[+] Loot Saved To: 
+/usr/share/blackwidow/www.starregistry.com_80/[0m
+[91m__________________________________________________________________________________________________[0m
+[0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m RUNNING INTERESTING EXTENSIONS STATIC ANALYSIS [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m RUNNING INTERESTING PARAMETERS STATIC ANALYSIS [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m RUNNING XSS STATIC ANALYSIS [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m RUNNING SSRF STATIC ANALYSIS [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m RUNNING REDIRECT STATIC ANALYSIS [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m RUNNING RCE STATIC ANALYSIS [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m RUNNING IDOR STATIC ANALYSIS [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m RUNNING SQL STATIC ANALYSIS [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m RUNNING LFI STATIC ANALYSIS [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m RUNNING SSTI STATIC ANALYSIS [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m RUNNING DEBUG STATIC ANALYSIS [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m DOWNLOADING ALL JAVASCRIPT FILES [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m DISPLAYING ALL JAVASCRIPT COMMENTS [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m DISPLAYING ALL JAVASCRIPT LINKS [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m RUNNING LINKFINDER [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m DISPLAYING PATH RELATIVE LINKS [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m DISPLAYING JAVASCRIPT URLS [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m DISPLAYING JAVASCRIPT DOMAINS [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m RUNNING COMMON FILE/DIRECTORY BRUTE FORCE [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[35m[1m
+  _|. _ _  _  _  _ _|_    v0.4.2
+ (_||| _) (/_(_|| (_| )
+[0m
+[33m[1mExtensions: [0m[36m[1mhtm, html, asp, aspx, php, jsp, js[0m[35m[1m | [0m[33m[1mHTTP method: [0m[36m[1mGET[0m[35m[1m | [0m[33m[1mThreads: [0m[36m[1m100[0m
+[33m[1mWordlist size: [0m[36m[1m9696[0m
+
+Output File: /usr/share/sniper/loot/workspace/www.starregistry.com/web/dirsearch-www.starregistry.com.txt
+
+Error Log: /usr/share/sniper/plugins/dirsearch/logs/errors-26-02-18_00-30-36.log
+
+[33m[1mTarget: [0m[36m[1mhttp://www.starregistry.com:80/[0m
+
+[0m[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m RUNNING HTTP REQUEST SMUGGLING DETECTION [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+
+  ______                         _              
+ / _____)                       | |             
+( (____  ____  _   _  ____  ____| | _____  ____ 
+ \____ \|    \| | | |/ _  |/ _  | || ___ |/ ___)
+ _____) ) | | | |_| ( (_| ( (_| | || ____| |    
+(______/|_|_|_|____/ \___ |\___ |\_)_____)_|    
+                    (_____(_____|               
+
+     @defparam                         v1.1
+
+[+] URL        : http://www.starregistry.com:80
+[+] Method     : POST
+[+] Endpoint   : 
+[+] Configfile : default.py
+[+] Timeout    : 5.0 seconds
+[+] Error      : Unable to connect to host
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m RUNNING NUCLEI SCAN [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m RUNNING SC0PE WEB VULNERABILITY SCAN [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+P5 - INFO, Server Header Disclosure - HTTP, http://www.starregistry.com:80//, server: envoy
+P4 - LOW, Clickjacking,http://www.starregistry.com:80/,x-frame-options: SAMEORIGIN
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m RUNNING SC0PE NETWORK VULNERABILITY SCAN [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+====================================================================================
+•?((¯°·..• Sc0pe Vulnerability Report by @xer0dayz •._.·°¯))؟• 
+====================================================================================
+Critical: 0
+High: 0
+Medium: 0
+Low: 1
+Info: 1
+Score: 3
+====================================================================================
+P4 - LOW, Clickjacking,http://www.starregistry.com:80/,x-frame-options: SAMEORIGIN
+P5 - INFO, Server Header Disclosure - HTTP, http://www.starregistry.com:80//, server: envoy
+====================================================================================
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m SCAN COMPLETE! [0m
+[92m====================================================================================[0m•x[92m[2026-02-18](00:30)[0mx•
+[91m                ____               [0m
+[91m    _________  /  _/___  ___  _____[0m
+[91m   / ___/ __ \ / // __ \/ _ \/ ___/[0m
+[91m  (__  ) / / // // /_/ /  __/ /    [0m
+[91m /____/_/ /_/___/ .___/\___/_/     [0m
+[91m               /_/                 [0m
+
+[94m[*][0m Opening loot directory /usr/share/sniper/loot/workspace/www.starregistry.com [94m[[0m[92mOK[0m[94m][0m
+[93m + -- --=[ Generating reports...[0m
+[92m[[94m|[92m][0m
+[93m + -- --=[ Sorting all files...[0m
+[93m + -- --=[ Removing blank screenshots and files...[0m
+[94m[[0m[91mi[0m[94m][0m ⚡ Upgrade to Sn1per Professional and unlock a world of powerful benefits! 🚀 [0m
+[94m[[0m[91mi[0m[94m][0m  [0m
+[94m[[0m[91mi[0m[94m][0m 💡 Don't miss out on important updates by using the Community version. [0m
+[94m[[0m[91mi[0m[94m][0m  [0m
+[94m[[0m[91mi[0m[94m][0m 🔝 The latest Professional version ( [91m11.0 [0m) offers unparalleled features, including: [0m
+[94m[[0m[91mi[0m[94m][0m  [0m
+[94m[[0m[91mi[0m[94m][0m     💻 Sleek Web UI [0m
+[94m[[0m[91mi[0m[94m][0m     🛠️ Extensive add-ons [0m
+[94m[[0m[91mi[0m[94m][0m     🔄 Seamless integrations [0m
+[94m[[0m[91mi[0m[94m][0m  [0m
+[94m[[0m[91mi[0m[94m][0m 🤝 Experience priority support, continuous updates, and enhanced capabilities tailored for professionals like you. [0m
+[94m[[0m[91mi[0m[94m][0m  [0m
+[94m[[0m[91mi[0m[94m][0m 💰 Maximize your investment and achieve exceptional results with Sn1per Professional. [0m
+[94m[[0m[91mi[0m[94m][0m  [0m
+[94m[[0m[91mi[0m[94m][0m 🔍 Learn more about the differences between the versions at: [94mhttps://sn1persecurity.com/wordpress/sn1per-community-vs-professional-whats-the-difference/ [0m
+[94m[[0m[91mi[0m[94m][0m  [0m
+[94m[[0m[91mi[0m[94m][0m 🛒 Purchase your Sn1per Professional license now at: [94mhttps://sn1persecurity.com/ [0m
+[93m + -- --=[ Done![0m

@@ -1,0 +1,12 @@
+HTTP/1.1 403 Forbidden
+date: Wed, 18 Feb 2026 00:30:16 GMT
+content-type: text/plain; charset=UTF-8
+content-length: 16
+x-frame-options: SAMEORIGIN
+referrer-policy: same-origin
+cache-control: private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0
+expires: Thu, 01 Jan 1970 00:00:01 GMT
+server: envoy
+cf-ray: 9cf96a361897eafc-ORD
+x-envoy-upstream-service-time: 36
+

@@ -1,0 +1,80 @@
+[sn1persecurity.com] •?((¯°·._.• Started Sn1per scan: www.starregistry.com [normal] (2026-02-18 00:12) •._.·°¯))؟•
+[sn1persecurity.com] •?((¯°·._.• Started Sn1per full portscan: www.starregistry.com [normal] (2026-02-18 00:12) •._.·°¯))؟•
+[sn1persecurity.com] •?((¯°·._.• Finished Sn1per full portscan: www.starregistry.com [normal] (2026-02-18 00:12) •._.·°¯))؟•
+[sn1persecurity.com] •?((¯°·._.• Finished Sn1per scan: www.starregistry.com [normal] (2026-02-18 00:12) •._.·°¯))؟•
+[sn1persecurity.com] •?((¯°·._.• Started Sn1per scan: www.starregistry.com [normal] (2026-02-18 00:28) •._.·°¯))؟•
+[sn1persecurity.com] •?((¯°·._.• Started Sn1per full portscan: www.starregistry.com [normal] (2026-02-18 00:28) •._.·°¯))؟•
+[sn1persecurity.com] •?((¯°·._.• Finished Sn1per full portscan: www.starregistry.com [normal] (2026-02-18 00:28) •._.·°¯))؟•
+[sn1persecurity.com] •?((¯°·._.• Finished Sn1per scan: www.starregistry.com [normal] (2026-02-18 00:28) •._.·°¯))؟•
+[sn1persecurity.com] •?((¯°·._.• Started Sn1per scan: http://www.starregistry.com:80 [webporthttp] (2026-02-18 00:30) •._.·°¯))؟•
+[sn1persecurity.com] •?((¯°·._.• Spider URL change detected on www.starregistry.com (2026-02-18 00:30) •._.·°¯))؟•
+</body>
+</html>
+<body>
+<center><h1>301
+<head><title>301
+<hr><center>nginx</center>
+<html>
+Access
+http://loc.gov
+https://csillagom.hu/
+https://goo.gl/maps/V4LsQmmfKDq3ke8HA
+https://goo.gl/maps/aX8SB5YpHeVoWbpe7
+https://goo.gl/maps/iD1qih9QuXZuhYuM9
+https://hubblesite.org/contents/news-releases/1993/news-1993-07.html
+https://starregistry.ca/
+https://starregistry.co.rs/
+https://www.bbb.org/
+https://www.facebook.com/StarRegistry/
+https://www.instagram.com/starregistry/
+https://www.pinterest.com/istarregistry
+[sn1persecurity.com] •?((¯°·._.• [+] [P5 - INFO] Server Header Disclosure - HTTP - URL: http://www.starregistry.com:80// - EVIDENCE: server: envoy (2026-02-18 00:30) •._.·°¯))؟•
+[sn1persecurity.com] •?((¯°·._.• [+] [P4 - LOW] Clickjacking - URL: http://www.starregistry.com:80/ - EVIDENCE: x-frame-options: SAMEORIGIN (2026-02-18 00:30) •._.·°¯))؟•
+[sn1persecurity.com] •?((¯°·._.• Finished Sn1per scan: http://www.starregistry.com:80 [webporthttp] (2026-02-18 00:30) •._.·°¯))؟•
+[sn1persecurity.com] •?((¯°·._.• Started Sn1per scan: https://www.starregistry.com:443 [webporthttps] (2026-02-18 00:31) •._.·°¯))؟•
+[sn1persecurity.com] •?((¯°·._.• Spider URL change detected on www.starregistry.com (2026-02-18 00:32) •._.·°¯))؟•
+https://www.starregistry.com
+https://www.starregistry.com//#
+https://www.starregistry.com//#content
+https://www.starregistry.com/1-custom-name-a-star-gift//#
+https://www.starregistry.com/1-custom-name-a-star-gift//#content
+https://www.starregistry.com/2-gold-deluxe-name-a-star-gift//#
+https://www.starregistry.com/2-gold-deluxe-name-a-star-gift//#content
+https://www.starregistry.com/3-gold-ultimate-name-a-star-gift//#
+https://www.starregistry.com/3-gold-ultimate-name-a-star-gift//#content
+https://www.starregistry.com/4-black-deluxe-name-a-star-gift//#
+https://www.starregistry.com/4-black-deluxe-name-a-star-gift//#content
+https://www.starregistry.com/5-black-ultimate-name-a-star-gift//#
+https://www.starregistry.com/5-black-ultimate-name-a-star-gift//#content
+https://www.starregistry.com/about//#
+https://www.starregistry.com/about//#content
+https://www.starregistry.com/aquarius//#
+https://www.starregistry.com/aquarius//#content
+https://www.starregistry.com/aquarius/aquarius-and-aquarius-compatibility/
+https://www.starregistry.com/aquarius/aquarius-and-pisces-compatibility/
+https://www.starregistry.com/aquarius/gifts-for-him/
+[sn1persecurity.com] •?((¯°·._.• [+] [P5 - INFO] Server Header Disclosure - HTTPS - URL: www.starregistry.com:443// - EVIDENCE: server: envoy (2026-02-18 00:32) •._.·°¯))؟•
+[sn1persecurity.com] •?((¯°·._.• [+] [P4 - LOW] Strict Tranposrt Security Not Enforced - URL: www.starregistry.com:443// - EVIDENCE:  (2026-02-18 00:32) •._.·°¯))؟•
+[sn1persecurity.com] •?((¯°·._.• [+] [P5 - INFO] X-Powered-By Header Found - URL: www.starregistry.com:443// - EVIDENCE: x-powered-by: PHP/8.2.30 (2026-02-18 00:32) •._.·°¯))؟•
+[sn1persecurity.com] •?((¯°·._.• [+] [P4 - LOW] Clickjacking - URL: https://www.starregistry.com:443/ - EVIDENCE: x-frame-options: SAMEORIGIN (2026-02-18 00:33) •._.·°¯))؟•
+[sn1persecurity.com] •?((¯°·._.• [+] [P5 - INFO] Robots.txt Detected - URL: https://www.starregistry.com:443/robots.txt - EVIDENCE: Disallow: /wp-content/uploads/wc-logs/
+Disallow: /wp-content/uploads/woocommerce_transient_files/
+Disallow: /wp-content/uploads/woocommerce_uploads/
+Disallow: /wp-admin/
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /account/
+Disallow: /admin/
+Disallow: /wp-admin/
+Disallow: /wp-includes/
+Disallow: /search/
+Disallow: /private/
+Disallow: /wp-content/uploads/woocommerce_uploads/
+Allow: /wp-admin/admin-ajax.php
+Sitemap: https://www.starregistry.com/sitemap.xml (2026-02-18 00:34) •._.·°¯))؟•
+[sn1persecurity.com] •?((¯°·._.• [+] [P5 - INFO] Sitemap.xml Detected - URL: https://www.starregistry.com:443/sitemap.xml - EVIDENCE: &lh;?xml version="1.0" encoding="UTF-8"?>&lh;?xml-stylesheet type="text/xsl" href="//www.starregistry.com/main-sitemap.xsl"?>
+&lh;!-- XML Sitemap generated by Yoast SEO --> (2026-02-18 00:34) •._.·°¯))؟•
+[sn1persecurity.com] •?((¯°·._.• [+] [P5 - INFO] Wordpress Detected 1 - URL: https://www.starregistry.com:443/ - EVIDENCE: &lh;meta name="generator" content="WordPress 6.8.3" /> (2026-02-18 00:34) •._.·°¯))؟•
+[sn1persecurity.com] •?((¯°·._.• [+] [P5 - INFO] Wordpress Detected 2 - URL: https://www.starregistry.com:443/blog/ - EVIDENCE: &lh;meta name="generator" content="WordPress 6.8.3" /> (2026-02-18 00:34) •._.·°¯))؟•
+[sn1persecurity.com] •?((¯°·._.• [+] [P5 - INFO] Wordpress Detected 3 - URL: https://www.starregistry.com:443/wordpress/ - EVIDENCE: &lh;meta name="generator" content="WordPress 6.8.3" /> (2026-02-18 00:34) •._.·°¯))؟•
+[sn1persecurity.com] •?((¯°·._.• Finished Sn1per scan: https://www.starregistry.com:443 [webporthttps] (2026-02-18 00:34) •._.·°¯))؟•

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.94SVN scan initiated Wed Feb 18 00:28:34 2026 as: nmap -&#45;script-args http.useragent=&apos;&apos; -&#45;open -sU -sS -&#45;script=/usr/share/nmap/scripts/vulners -oX /usr/share/sniper/loot/workspace/www.starregistry.com/nmap/nmap-www.starregistry.com.xml -p T:1-65535,U:53,U:67,U:68,U:69,U:88,U:161,U:162,U:137,U:138,U:139,U:389,U:500,U:520,U:2049 www.starregistry.com -->
+<nmaprun scanner="nmap" args="nmap -&#45;script-args http.useragent=&apos;&apos; -&#45;open -sU -sS -&#45;script=/usr/share/nmap/scripts/vulners -oX /usr/share/sniper/loot/workspace/www.starregistry.com/nmap/nmap-www.starregistry.com.xml -p T:1-65535,U:53,U:67,U:68,U:69,U:88,U:161,U:162,U:137,U:138,U:139,U:389,U:500,U:520,U:2049 www.starregistry.com" start="1771374514" startstr="Wed Feb 18 00:28:34 2026" version="7.94SVN" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="65535" services="1-65535"/>
+<scaninfo type="udp" protocol="udp" numservices="14" services="53,67-69,88,137-139,161-162,389,500,520,2049"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<runstats><finished time="1771374514" timestr="Wed Feb 18 00:28:34 2026" summary="Nmap done at Wed Feb 18 00:28:34 2026; 0 IP addresses (0 hosts up) scanned in 0.12 seconds" elapsed="0.12" exit="success"/><hosts up="0" down="0" total="0"/>
+</runstats>
+</nmaprun>

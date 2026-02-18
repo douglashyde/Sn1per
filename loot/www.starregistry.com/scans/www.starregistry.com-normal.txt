@@ -1,0 +1,2 @@
+sniper -t www.starregistry.com -m normal --noreport 
+sniper -t www.starregistry.com -m normal --noreport 

@@ -1,0 +1,26 @@
+HTTP/1.1 200 OK
+date: Wed, 18 Feb 2026 00:31:31 GMT
+server: envoy
+
+HTTP/2 200 
+date: Wed, 18 Feb 2026 00:31:31 GMT
+content-type: text/html; charset=UTF-8
+server: cloudflare
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=PCF22e9y5ZA50yE7KNjhooPVerNshIeONYaBhiDzxOmfmcUaa4FfbkXAHtbVVympOsMH5Bx9ogYaVp3sTystwg%2BKHo7cy6pcJV8K4jnA2LvyjGSY"}]}
+last-modified: Tue, 17 Feb 2026 19:45:08 GMT
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+x-powered-by: PHP/8.2.30
+x-xss-protection: 1; mode=block
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+referrer-policy: strict-origin
+permissions-policy: geolocation=(),midi=(),sync-xhr=(),microphone=(),camera=(),magnetometer=(),gyroscope=(),fullscreen=(self)
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+vary: accept-encoding
+age: 1193
+cache-control: max-age=86400
+cf-cache-status: HIT
+cf-ray: 9cf96c0fec066172-ORD
+alt-svc: h3=":443"; ma=86400
+x-envoy-upstream-service-time: 84
+
